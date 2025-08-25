@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>مستر وليد - المواد</title>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    h1, h2, h3 {
+      color: #fff;
+      margin: 20px 0;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6),
+                   4px 4px 12px rgba(0,0,0,0.4);
+      transition: transform 0.3s;
+    }
+
+    h1 {
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    h2 {
+      font-size: 28px;
+    }
+
+    h3 {
+      font-size: 24px;
+    }
+
+    h1:hover, h2:hover, h3:hover {
+      transform: scale(1.05) rotate(-1deg);
+      text-shadow: 3px 3px 8px rgba(0,0,0,0.8),
+                   6px 6px 14px rgba(0,0,0,0.5);
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      width: 300px;
+      padding: 25px;
+      background: #fff;
+      border-radius: 20px;
+      text-decoration: none;
+      color: #333;
+      font-size: 24px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    }
+
+    .icon {
+      font-size: 40px;
+      margin-left: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>مستر وليد عبده</h1>
+  <h2>📚 مدرس التاريخ والجغرافيا</h2>
+  <h3>📞 01094559287</h3>
+
+  <div class="container">
+    <a href="olaa.html" class="card">
+      <div class="icon"></div>
+      اختبارات أولى ثانوي
+    </a>
+    <a href="tanya.html" class="card">
+      <div class="icon"></div>
+      اختبارات ثانية ثانوي
+    </a>
+    <a href="talta.html" class="card">
+      <div class="icon"></div>
+      اختبارات ثالثة ثانوي
+    </a>
+  </div>
+</body>
+</html>
